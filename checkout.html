@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+  <img src="logo.png" alt="logo">
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <ul id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="cart.html" >Cart</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="checkout.html" class="active">Checkout</a></li>
+  </ul>
+</nav>
+
+
+<div class="checkout-container">
+
+  <h1>Checkout 💳</h1>
+
+  <form id="checkoutForm">
+
+    <div class="input-group">
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your name" required>
+    </div>
+
+    <div class="input-group">
+      <label>Address</label>
+      <input type="text" placeholder="Enter your address" required>
+    </div>
+
+    <div class="input-group">
+      <label>Phone</label>
+      <input type="tel" placeholder="Enter your phone number" required>
+    </div>
+
+   <div class="input-group">
+  <label>Payment Method</label>
+  <select id="paymentMethod" onchange="toggleVisaFields()">
+    <option value="cash">Cash on Delivery</option>
+    <option value="visa">Visa</option>
+  </select>
+</div>
+
+<div id="visaFields" style="display: none;">
+
+  <div class="input-group">
+    <label>Card Holder Name</label>
+    <input type="text" placeholder="Name on card">
+  </div>
+
+  <div class="input-group">
+    <label>Card Number</label>
+    <input type="text" placeholder="xxxx xxxx xxxx xxxx">
+  </div>
+
+  <div class="input-group">
+    <label>CVV</label>
+    <input type="password" placeholder="***">
+  </div>
+
+</div>
+    <button type="submit">Place Order 🚀</button>
+
+  </form>
+
+</div>
+<section id="contact">
+    <div class="container">
+        <div class="contact-content">
+
+            <div class="contact-info">
+                <div>
+                    <h3>Address</h3>
+                    <p><i class="fa-solid fa-location-dot"></i>Egypt,Minya</p>
+                    <p><i class="fa-solid fa-phone"></i> Telephone: 01097777771</p>
+                    <p><i class="fa-regular fa-envelope"></i> Beauty@gmail.com</p>
+                </div>
+                <div>
+                   
+                </div>
+                <div>
+                    <h3>Follow us</h3>
+                    <a href="" class="face"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="" class="threads"><i class="fa-brands fa-threads"></i></a>
+                    <a href="" class="insta-icon"><i class="fa-brands fa-instagram"></i></a>
+                   <a href="" class="tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                   <a href="" class="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+
+                </div>
+            </div> <!-- contact-info -->
+
+            <!-- Logo Image instead of Form -->
+            <div class="contact-logo">
+                <img src="logo.png" alt="Logo Fetila">
+            </div>
+
+        </div><!--contact-content-->
+    </div><!-- container -->
+</section>
+
+<footer id="footer">
+<p>All rights reserved ©</p>
+<script>
+  function toggleMenu() {
+  document.getElementById("navMenu").classList.toggle("show");
+}
+
+</script>
+<script>
+function toggleMenu() {
+  document.getElementById("navMenu").classList.toggle("show");
+}
+</script>
+
+<script>
+document.getElementById("checkoutForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  alert("Order placed successfully 🎉");
+
+  localStorage.removeItem("cart");
+
+  window.location.href = "index.html"; 
+});
+
+
+function toggleVisaFields() {
+  const method = document.getElementById("paymentMethod").value;
+  const visaFields = document.getElementById("visaFields");
+
+  if (method === "visa") {
+    visaFields.style.display = "block";
+  } else {
+    visaFields.style.display = "none";
+  }
+}
+
+</script>
+
+<script src="js/main.js"></script>
+</body>
+</html>

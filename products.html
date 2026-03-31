@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+  <img src="logo.png" alt="logo">
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <ul id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html"class="active">Products</a></li>
+    <li><a href="cart.html" >Cart</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="checkout.html">Checkout</a></li>
+  </ul>
+</nav>
+  <h1>Our Products 💄</h1>
+
+
+<div class="filter-bar">
+  <button onclick="filterProducts('all')" class="active">All</button>
+  <button onclick="filterProducts('makeup')">Makeup</button>
+  <button onclick="filterProducts('skincare')">Skincare</button>
+</div>
+
+<div class="sub-filter" id="makeupFilters">
+  <button onclick="filterProducts('makeup')" class="active">All</button>
+  <button onclick="filterProducts('eyeliner')">Eyeliner</button>
+  <button onclick="filterProducts('highlighter')">Highlighter</button>
+  <button onclick="filterProducts('eyeshadow')">Eyeshadow</button>
+  <button onclick="filterProducts('blusher')">Blusher</button>
+  <button onclick="filterProducts('Beauty Blender')">Beauty Blender</button>
+  <button onclick="filterProducts('brush')">brush</button>
+  <button onclick="filterProducts('concealer')">concealer</button>
+  <button onclick="filterProducts('cream')">cream</button>
+  <button onclick="filterProducts('eyebrow')">eyebrow</button>
+  <button onclick="filterProducts('foundation')">foundation</button>
+  <button onclick="filterProducts('lip')">lip</button>
+  <button onclick="filterProducts('mascara')">mascara</button>
+</div>
+  <div id="products" class="products-container"></div>
+
+<div id="cart-icon" onclick="goToCart()">
+  <i class="fa-solid fa-cart-shopping"></i>
+  <span id="cart-count">0</span>
+</div>
+
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>

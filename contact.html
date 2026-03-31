@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <img src="logo.png" alt="logo">
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <ul id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="cart.html">Cart</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="checkout.html">Checkout</a></li>
+  </ul>
+</nav>
+
+<h1>Contact Us 📞</h1>
+
+<div class="contact-form">
+  <form id="contactForm">
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</div>
+
+<section id="contact">
+    <div class="container">
+        <div class="contact-content">
+
+            <div class="contact-info">
+                <div>
+                    <h3>Address</h3>
+                    <p><i class="fa-solid fa-location-dot"></i>Egypt,Minya</p>
+                    <p><i class="fa-solid fa-phone"></i> Telephone: 01097777771</p>
+                    <p><i class="fa-regular fa-envelope"></i> Beauty@gmail.com</p>
+                </div>
+                <div>
+                   
+                </div>
+                <div>
+                    <h3>Follow us</h3>
+                    <a href="" class="face"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="" class="threads"><i class="fa-brands fa-threads"></i></a>
+                    <a href="" class="insta-icon"><i class="fa-brands fa-instagram"></i></a>
+                   <a href="" class="tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                   <a href="" class="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+
+                </div>
+            </div> <!-- contact-info -->
+
+            <!-- Logo Image instead of Form -->
+            <div class="contact-logo">
+                <img src="logo.png" alt="Logo Fetila">
+            </div>
+
+        </div><!--contact-content-->
+    </div><!-- container -->
+</section>
+
+<footer id="footer">
+<p>All rights reserved ©</p>
+<script>
+  function toggleMenu() {
+  document.getElementById("navMenu").classList.toggle("show");
+}
+
+</script>
+<script>
+function toggleMenu() {
+  document.getElementById("navMenu").classList.toggle("show");
+}
+</script>
+<script>
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you! Your message has been sent.');
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
